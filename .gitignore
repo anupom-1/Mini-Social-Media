@@ -1,0 +1,32 @@
+# Virtual Environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Django
+*.log
+*.pot
+*.py[cod]
+
+# Database (for safety, even though you use MySQL)
+*.sqlite3
+db.sqlite3
+
+# Environment variables (IMPORTANT for MySQL password)
+.env
+
+# Media files (user uploaded images)
+media/
+
+# Static files (optional, if generated)
+staticfiles/
+
+# IDE / Editor
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
