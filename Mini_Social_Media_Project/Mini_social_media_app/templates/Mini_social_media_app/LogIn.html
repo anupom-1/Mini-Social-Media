@@ -1,0 +1,15 @@
+{% extends "Mini_social_media_app/base.html" %}
+
+{% block title %}
+LogIn
+{% endblock %}
+
+{% block content %}
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Login</button>
+</form>
+<p>Not registered? <a href="{% url 'Register' %}">Register here</a></p>
+</div>
+{% endblock %}

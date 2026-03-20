@@ -1,0 +1,21 @@
+{% extends "Mini_social_media_app/base.html" %}
+
+{% block title %}
+DashBoard
+{% endblock%}
+
+{% block content %}
+{% if user.is_authenticated %}
+    <h2>Welcome {{ user.first_name }}</h2>
+    {% if user_session %}
+        <p>Session Key: {{ user_session.session_key }}</p>
+        <p>Login Time: {{ user_session.login_time }}</p>
+    {% endif %}
+{% else %}
+    <a href="{% url 'LogIn' %}">Login</a>
+{% endif %}
+
+<div>
+    <button type="submit"><a href="{% url 'Logout' %}">LogOut</a></button>
+</div>
+{% endblock %}

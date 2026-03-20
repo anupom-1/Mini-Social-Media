@@ -122,3 +122,8 @@ USE_TZ = True
 STATIC_URL = 'static/'
 
 AUTH_USER_MODEL = "Mini_social_media_app.CustomUser"
+
+
+AUTHENTICATION_BACKENDS = [
+    "Mini_social_media_app.backends.EmailBackend"
+    ]
