@@ -1,0 +1,29 @@
+{% extends "Mini_social_media_app/base.html" %}
+
+{% block content %}
+
+<div class="card card-custom p-4">
+
+    <h4>{{ profile.user.first_name }}</h4>
+    <p>{{ profile.bio }}</p>
+
+    {% if request.user.profile != profile %}
+        <form method="post" action="{% url 'Mini_social_media_app:following' profile.id %}">
+            {% csrf_token %}
+            <button class="btn btn-info btn-sm">Follow</button>
+        </form>
+    {% endif %}
+
+    <hr>
+
+    <h5>Posts</h5>
+
+    {% for post in posts %}
+        <div class="card mt-2 p-2">
+            <p>{{ post.description }}</p>
+        </div>
+    {% endfor %}
+
+</div>
+
+{% endblock %}
