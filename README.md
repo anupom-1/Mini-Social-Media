@@ -38,7 +38,8 @@ Mini Social Media App is a modern, interactive social media web application buil
 
 -Dashboard with friend posts: [Dashboard](Mini_Social_Media_Project/screenshots/Dashboard.png)
 
--Profile Page: [Profile](Mini_Social_Media_Project/screenshots/Profile_page_top.png, Mini_Social_Media_Project/screenshots/Profile_page_bottom.png)
+-Profile Page(Top part): [Profile-top](Mini_Social_Media_Project/screenshots/Profile_page_top.png)
+-Profile Page(Bottom part): [Profile-bottom](Mini_Social_Media_Project/screenshots/Profile_page_bottom.png)
 
 -Registration Page: [Register](Mini_Social_Media_Project/screenshots/Register.png)
 
